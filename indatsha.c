@@ -18,8 +18,7 @@ int main(){
 
             printf("CAUSE NO ONE TOUCHES ME LIKE YOU DO\n");
 
+            question();
+
         }
-
-        
-
 }
